@@ -1,0 +1,2 @@
+# Integrative-Transcriptomic-Analysis-Identifies-Metabolic-Genes-in-Lung-Squamous-Cell-Carcinoma
+Integrative transcriptomic analysis of lung squamous cell carcinoma using UCSC Xena Browser (TCGA TARGET GTEx / GDC TCGA LUSC datasets) to identify metabolism-related genes associated with chemoresistance. The workflow includes differential expression analysis, metabolic gene filtering, functional enrichment
